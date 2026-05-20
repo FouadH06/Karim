@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moneta Archive | Collectionnez le passé. Possédez l'histoire.</title>
+    <meta name="description" content="Un catalogue en ligne premium pour des devises historiques de collection, des pièces anciennes, des billets de banque antiques et des ensembles de collectionneurs soigneusement sélectionnés.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Moneta Archive</a>
+            <button class="mobile-menu-toggle" aria-label="Toggle Navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Accueil</a></li>
+                    <li><a href="#about" class="nav-link">À propos</a></li>
+                    <li><a href="#collection" class="nav-link">Collection</a></li>
+                    <li><a href="#featured" class="nav-link">En vedette</a></li>
+                    <li><a href="#timeline" class="nav-link">Chronologie</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container reveal">
+                <div class="hero-content">
+                    <span class="badge">Catalogue de Collection Sélectionné</span>
+                    <h1 class="headline">Devises Historiques pour Collectionneurs Modernes.</h1>
+                    <p class="subtitle">Explorez des pièces de monnaie anciennes, des billets rares et des devises de collection inspirés par des siècles de commerce, de culture et d'histoire.</p>
+                    <div class="hero-buttons">
+                        <a href="#collection" class="btn btn-primary">Explorer la Collection</a>
+                        <a href="#featured" class="btn btn-outline">Voir l'article en vedette</a>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i> Époque en vedette : Monnaies du 19e-20e siècle
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="assets/images/hero-bg.jpg" alt="Cartes et pièces de monnaie anciennes sur un bureau de collectionneur" class="hero-image">
+                    <div class="hero-image-backdrop"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Une Boutique Inspirée par l'Histoire</h2>
+                    <p class="section-desc">Moneta Archive est une boutique de devises premium fictive créée pour un projet web scolaire. Le site présente des pièces et billets historiques comme des objets de collection porteurs d'histoires de commerce, de culture, de politique et de design.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card reveal">
+                        <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                        <h3>Pièces Sélectionnées</h3>
+                        <p>Des articles soigneusement choisis qui reflètent des périodes uniques de l'histoire humaine.</p>
+                    </div>
+                    <div class="feature-card reveal" style="transition-delay: 0.1s;">
+                        <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+                        <h3>Récit Historique</h3>
+                        <p>Chaque pièce est accompagnée d'un contexte détaillé sur son origine et son époque.</p>
+                    </div>
+                    <div class="feature-card reveal" style="transition-delay: 0.2s;">
+                        <div class="feature-icon"><i class="fas fa-box-open"></i></div>
+                        <h3>Présentation de Collectionneur</h3>
+                        <p>Une esthétique de présentation premium parfaite pour les passionnés et les cadeaux.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collection Section -->
+        <section id="collection" class="collection section-padding bg-parchment">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Notre Collection</h2>
+                    <p class="section-desc">Pièces, billets de banque et ensembles de collection choisis pour leur caractère historique et leur beauté visuelle.</p>
+                </div>
+
+                <!-- Category 1: Antique Coins -->
+                <div class="category-group">
+                    <h3 class="category-title reveal">Pièces Anciennes</h3>
+                    <div class="product-grid">
+                        <!-- Product 1 -->
+                        <article class="product-card reveal">
+                            <div class="product-image-container">
+                                <img src="assets/images/ottoman-silver-coin.jpg" alt="Ancienne pièce d'argent ottomane historique">
+                                <span class="product-tag">Pièce Ancienne</span>
+                            </div>
+                            <div class="product-content">
+                                <h4 class="product-name">Pièce d'Argent Ottomane</h4>
+                                <p class="product-desc">Une pièce de collection représentant le design monétaire de l'ère ottomane et l'histoire du commerce régional.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">45 $</span>
+                                    <div class="product-actions">
+                                        <button class="btn-icon wishlist-btn" aria-label="Ajouter aux favoris" title="Ajouter aux favoris"><i class="far fa-heart"></i></button>
+                                        <a href="#collection" class="btn btn-small">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- Product 2 -->
+                        <article class="product-card reveal" style="transition-delay: 0.1s;">
+                            <div class="product-image-container">
+                                <img src="assets/images/french-franc-coin.jpg" alt="Pièce de monnaie française ancienne en franc">
+                                <span class="product-tag">Pièce Européenne</span>
+                            </div>
+                            <div class="product-content">
+                                <h4 class="product-name">Pièce en Franc Français</h4>
+                                <p class="product-desc">Une pièce de style vintage inspirée du design monétaire français classique et de l'héritage numismatique européen.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">32 $</span>
+                                    <div class="product-actions">
+                                        <button class="btn-icon wishlist-btn" aria-label="Ajouter aux favoris" title="Ajouter aux favoris"><i class="far fa-heart"></i></button>
+                                        <a href="#collection" class="btn btn-small">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- Product 3 -->
+                        <article class="product-card reveal" style="transition-delay: 0.2s;">
+                            <div class="product-image-container">
+                                <img src="assets/images/roman-coin.jpg" alt="Gros plan d'une pièce de monnaie de l'Empire Romain en bronze">
+                                <span class="product-tag">Inspiration Antique</span>
+                            </div>
+                            <div class="product-content">
+                                <h4 class="product-name">Pièce Réplique de l'Empire Romain</h4>
+                                <p class="product-desc">Un objet de collection d'exposition inspiré de la monnaie romaine antique et de l'iconographie impériale.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">58 $</span>
+                                    <div class="product-actions">
+                                        <button class="btn-icon wishlist-btn" aria-label="Ajouter aux favoris" title="Ajouter aux favoris"><i class="far fa-heart"></i></button>
+                                        <a href="#collection" class="btn btn-small">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 2: Historical Banknotes -->
+                <div class="category-group">
+                    <h3 class="category-title reveal">Billets Historiques</h3>
+                    <div class="product-grid">
+                        <!-- Product 4 -->
+                        <article class="product-card reveal">
+                            <div class="product-image-container">
+                                <img src="assets/images/lebanese-banknote.jpg" alt="Ancien billet de banque libanais vintage avec motifs classiques">
+                                <span class="product-tag">Billet de Banque</span>
+                            </div>
+                            <div class="product-content">
+                                <h4 class="product-name">Ancien Billet Libanais</h4>
+                                <p class="product-desc">Un billet de style historique inspiré par l'héritage monétaire du Liban et le design d'impression classique.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">40 $</span>
+                                    <div class="product-actions">
+                                        <button class="btn-icon wishlist-btn" aria-label="Ajouter aux favoris" title="Ajouter aux favoris"><i class="far fa-heart"></i></button>
+                                        <a href="#collection" class="btn btn-small">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- Product 5 -->
+                        <article class="product-card reveal" style="transition-delay: 0.1s;">
+                            <div class="product-image-container">
+                                <img src="assets/images/british-pound-note.jpg" alt="Vieux billet de banque historique de la livre sterling britannique">
+                                <span class="product-tag">Billet de Banque</span>
+                            </div>
+                            <div class="product-content">
+                                <h4 class="product-name">Billet d'Archive de la Livre Sterling</h4>
+                                <p class="product-desc">Un billet de collection inspiré de l'esthétique traditionnelle des billets britanniques et de ses détails gravés.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">35 $</span>
+                                    <div class="product-actions">
+                                        <button class="btn-icon wishlist-btn" aria-label="Ajouter aux favoris" title="Ajouter aux favoris"><i class="far fa-heart"></i></button>
+                                        <a href="#collection" class="btn btn-small">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- Product 6 -->
+                        <article class="product-card reveal" style="transition-delay: 0.2s;">
+                            <div class="product-image-container">
+                                <img src="assets/images/egyptian-pound-note.jpg" alt="Billet de banque vintage égyptien">
+                                <span class="product-tag">Billet de Banque</span>
+                            </div>
+                            <div class="product-content">
+                                <h4 class="product-name">Billet Héritage de la Livre Égyptienne</h4>
+                                <p class="product-desc">Un design de billet d'inspiration vintage célébrant l'histoire régionale, l'architecture et l'art monétaire.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">38 $</span>
+                                    <div class="product-actions">
+                                        <button class="btn-icon wishlist-btn" aria-label="Ajouter aux favoris" title="Ajouter aux favoris"><i class="far fa-heart"></i></button>
+                                        <a href="#collection" class="btn btn-small">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Category 3: Collector Sets -->
+                <div class="category-group">
+                    <h3 class="category-title reveal">Ensembles de Collection</h3>
+                    <div class="product-grid">
+                        <!-- Product 7 -->
+                        <article class="product-card reveal">
+                            <div class="product-image-container">
+                                <img src="assets/images/world-currency-set.jpg" alt="Collection de différentes devises et pièces du monde">
+                                <span class="product-tag">Ensemble de Collection</span>
+                            </div>
+                            <div class="product-content">
+                                <h4 class="product-name">Kit de Démarrage Devises du Monde</h4>
+                                <p class="product-desc">Un ensemble de démarrage pour les collectionneurs intéressés par différentes régions et styles historiques.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">95 $</span>
+                                    <div class="product-actions">
+                                        <button class="btn-icon wishlist-btn" aria-label="Ajouter aux favoris" title="Ajouter aux favoris"><i class="far fa-heart"></i></button>
+                                        <a href="#collection" class="btn btn-small">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        <!-- Product 8 -->
+                        <article class="product-card reveal" style="transition-delay: 0.1s;">
+                            <div class="product-image-container">
+                                <img src="assets/images/middle-east-currency-set.jpg" alt="Ensemble de billets de banque et pièces historiques du Moyen-Orient">
+                                <span class="product-tag">Ensemble de Collection</span>
+                            </div>
+                            <div class="product-content">
+                                <h4 class="product-name">Ensemble Devises du Moyen-Orient</h4>
+                                <p class="product-desc">Une collection thématique inspirée par l'histoire monétaire du Moyen-Orient et le commerce méditerranéen.</p>
+                                <div class="product-footer">
+                                    <span class="product-price">110 $</span>
+                                    <div class="product-actions">
+                                        <button class="btn-icon wishlist-btn" aria-label="Ajouter aux favoris" title="Ajouter aux favoris"><i class="far fa-heart"></i></button>
+                                        <a href="#collection" class="btn btn-small">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Item Section -->
+        <section id="featured" class="featured section-padding">
+            <div class="container featured-container reveal">
+                <div class="featured-image-wrapper">
+                    <img src="assets/images/ottoman-silver-coin.jpg" alt="Détail de la pièce d'argent ottomane en vedette" class="featured-image">
+                    <div class="gold-border"></div>
+                </div>
+                <div class="featured-content">
+                    <div class="section-header align-left">
+                        <h2>Pièce de Collection en Vedette</h2>
+                        <h3 class="featured-title">Pièce d'Argent Ottomane</h3>
+                        <p class="section-desc">Une pièce de style antique magnifiquement présentée, inspirée du design de la monnaie ottomane, sélectionnée pour son esthétique historique et son attrait pour les collectionneurs.</p>
+                    </div>
+                    <ul class="featured-details">
+                        <li><strong>Type :</strong> Pièce Ancienne</li>
+                        <li><strong>Époque :</strong> D'inspiration ottomane</li>
+                        <li><strong>État :</strong> Pièce d'exposition</li>
+                    </ul>
+                    <div class="featured-price-row">
+                        <span class="featured-price">45 $</span>
+                        <button class="btn btn-primary wishlist-btn">Ajouter aux favoris</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section id="timeline" class="timeline-section section-padding bg-dark">
+            <div class="container">
+                <div class="section-header light-text reveal">
+                    <h2>La Monnaie à Travers le Temps</h2>
+                    <p class="section-desc">Retracez l'évolution de la monnaie, des premiers échanges métalliques au patrimoine de collection moderne.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Monnaie Antique</h3>
+                            <p>Premières pièces de métal utilisées pour le commerce et l'identité de l'empire.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Commerce Médiéval</h3>
+                            <p>Les pièces sont devenues des symboles de royaumes, de routes et de puissance économique.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Billets Papier</h3>
+                            <p>La monnaie imprimée a introduit de nouveaux systèmes de sécurité et de design.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Collection Moderne</h3>
+                            <p>Les devises historiques sont devenues des pièces de collection de la mémoire culturelle.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Collect Section -->
+        <section class="why-collect section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Pourquoi Collectionner la Monnaie Historique ?</h2>
+                </div>
+                <div class="why-grid">
+                    <div class="why-card reveal">
+                        <div class="why-icon"><i class="fas fa-globe"></i></div>
+                        <h3>Valeur Culturelle</h3>
+                        <p>Connectez-vous avec les expressions artistiques et culturelles des civilisations passées.</p>
+                    </div>
+                    <div class="why-card reveal" style="transition-delay: 0.1s;">
+                        <div class="why-icon"><i class="fas fa-palette"></i></div>
+                        <h3>Design Artistique</h3>
+                        <p>Appréciez les gravures complexes et la typographie de la monnaie historique.</p>
+                    </div>
+                    <div class="why-card reveal" style="transition-delay: 0.2s;">
+                        <div class="why-icon"><i class="fas fa-landmark"></i></div>
+                        <h3>Mémoire Historique</h3>
+                        <p>Préservez des pièces tangibles d'événements, d'empires et d'époques.</p>
+                    </div>
+                    <div class="why-card reveal" style="transition-delay: 0.3s;">
+                        <div class="why-icon"><i class="fas fa-gift"></i></div>
+                        <h3>Idée Cadeau Unique</h3>
+                        <p>Offrez un cadeau attentionné et significatif aux passionnés d'histoire.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="gallery section-padding bg-parchment">
+            <div class="container-fluid">
+                <div class="section-header reveal">
+                    <h2>Archive Visuelle</h2>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal">
+                        <img src="assets/images/gallery-1.jpg" alt="Détails macro d'une pièce antique">
+                        <div class="gallery-overlay"><span>Détails Antiques</span></div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="assets/images/gallery-2.jpg" alt="Art et gravure sur un billet de banque historique">
+                        <div class="gallery-overlay"><span>Art des Billets</span></div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="assets/images/gallery-3.jpg" alt="Bureau de collectionneur numismatique avec pièces">
+                        <div class="gallery-overlay"><span>Bureau de Collectionneur</span></div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="assets/images/gallery-4.jpg" alt="Loupe explorant des documents d'archives antiques">
+                        <div class="gallery-overlay"><span>Ambiance d'Archives</span></div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="assets/images/gallery-5.jpg" alt="Pile de pièces d'or historiques">
+                        <div class="gallery-overlay"><span>Monnaie d'Or</span></div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="assets/images/gallery-6.jpg" alt="Carte du monde vintage avec assortiment de devises">
+                        <div class="gallery-overlay"><span>Devises du Monde</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Contacter les Archives</h2>
+                    <p class="section-desc">Contactez-nous pour toute question sur notre collection, des détails historiques ou des retours sur le projet.</p>
+                </div>
+                <div class="contact-wrapper reveal">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Emplacement</h4>
+                                <p>Beyrouth, Liban</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>E-mail</h4>
+                                <p>contact@moneta-archive.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Horaires</h4>
+                                <p>Lundi–Samedi<br>10h00–19h00</p>
+                            </div>
+                        </div>
+                        <div class="contact-decor">
+                            <i class="fas fa-compass"></i>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Nom</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="reason">Raison du contact</label>
+                                <select id="reason" name="reason" required>
+                                    <option value="" disabled selected>Sélectionnez une raison...</option>
+                                    <option value="Question générale">Question générale</option>
+                                    <option value="Information produit">Information produit</option>
+                                    <option value="Ensemble de collection">Ensemble de collection</option>
+                                    <option value="Retour sur le projet scolaire">Retour sur le projet scolaire</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Envoyer le Message</button>
+                            <div id="formSuccess" class="form-success hidden">Merci ! Votre message a été reçu.</div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">Moneta Archive</a>
+                <p class="slogan">Collectionnez le passé. Possédez l'histoire.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#collection">Collection</a></li>
+                    <li><a href="#featured">En vedette</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Beyrouth, Liban</p>
+                <p>contact@moneta-archive.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; <span id="year"></span> Moneta Archive. Tous droits réservés.</p>
+            <p class="small-note">Site web de projet scolaire fictif.</p>
+        </div>
+    </footer>
+
+    <!-- JS Toast Notification -->
+    <div id="toast" class="toast">Article ajouté aux favoris.</div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
